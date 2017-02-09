@@ -3,6 +3,8 @@ Welcome to the FFBEBot wiki! A wiki for a bot dedicated for the mobile Game Fina
 Here you will find some basic information on the commands the bot supports
 ## Commands
 These are the current list of commands available for the bot(Updated Feb 9,2017)
+
+
 Name        | Description           |  module 
 ------------- |-------------| -----|---
  -!ping      | gets either the difference from the average response time or response time(depending on what it's toggled to default:average) | core
