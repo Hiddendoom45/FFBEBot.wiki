@@ -23,4 +23,6 @@ These are the current list of commands available for the bot(Updated Feb 9,2017)
 |-!waifu|random waifu|Salt|
 
 
-
+### Setting up the bot for yourself
+Created this section due to not being able to maintain the bot for the past few weeks
+[Click here to see the guide](https://github.com/Hiddendoom45/FFBEBot/wiki/Add)
