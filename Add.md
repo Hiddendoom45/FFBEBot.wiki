@@ -13,5 +13,11 @@ NOTE: this will tell you how to replicate the setup I have for the bot and is no
 `public static final String ownerID="206193542693912578";`
     - Additionally replace "Secrets.token" with your bot token, in double quotes `public static final String token=Secrets.token;`
     -You will also need to download the following external Jar files, JDA(netdv8tion), JSoup, and optionally the Google Drive API(note if you don't download this then just delete all the code that shows up with error on eclipse(things should probably still work))
-    -To setup the automatic saving of the important java files on google drive 
+    -To setup the automatic saving of the important java files on google drive
+[Placeholders, will be a while before next edit >> general idea of what to do]
+-enabling google drive api on google account stuff, generating token etc
+-compiling and running as a runnable jar
+-optional: using heroku as deployment method following their tutorial for java and some shenanigans to run w/ a typical runnable jar file(this is the more difficult part to figure out)
+-Additional stuff on how to edit some static variables for the summon simulator etc,(also potentially create some impossible scenarios for fun)
+-short guide on how to get it to reload data automatically
 TODO: actually complete this guide 
